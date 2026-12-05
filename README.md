@@ -14,6 +14,7 @@ Now: building.
 | Aug 2024 | 🟢 Trading | #1 trader by volume on BullX | ★★★★☆ |
 | Apr 2024 | 🟢 Trading | ezETH depeg | ★★★☆☆ |
 | Late 2023 | 🟢 Trading | USDT arbitrage | ★★☆☆☆ |
+| Summer 2023 | 🔵 Work | Bank internship | |
 | Mid 2023 | 🟢 Trading | Cross-site arbitrage | ★★☆☆☆ |
 | Mid 2023 | 🟣 Data science | Kaggle bronze medal | |
 | Early 2023 | 🟢 Trading | CS skins | ★★★☆☆ |
@@ -26,5 +27,10 @@ Now: building.
 | 2017 | 🟣 Gaming | Overwatch Grandmaster · Hearthstone top 40 Legend | |
 | 2017 | 🔴 Trading | Blowup | |
 | 2012 – 2017 | 🟢 Trading | TF2 and CS:GO trading | ★☆☆☆☆ |
+
+### Education
+
+**National University of Singapore** · Data Science  
+First Class Honours · Dean's List (1x)
 
 <sub>PnL is relative, out of 5 stars. Also at [johntanas.github.io](https://johntanas.github.io).</sub>
