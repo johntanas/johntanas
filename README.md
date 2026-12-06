@@ -34,4 +34,4 @@ Now: building.
 First Class Honours · Dean's List (1x)
 
 <sub>PnL is relative, out of 5 stars.</sub>
-Contact: 057b490a14e5a3428d8bd4b6e8f835ad6c4fb4fc7c2c1f3d1f983674a54b5e7811
+<sub>Contact: 057b490a14e5a3428d8bd4b6e8f835ad6c4fb4fc7c2c1f3d1f983674a54b5e7811</sub>
