@@ -16,7 +16,7 @@ Now: building.
 | Late 2023 | 🟢 Trading | USDT arbitrage | ★★☆☆☆ |
 | Summer 2023 | 🔵 Work | Bank internship | |
 | Mid 2023 | 🟢 Trading | Cross-site arbitrage | ★★☆☆☆ |
-| Mid 2023 | 🟣 Data science | Kaggle bronze medal | |
+| Mid 2023 | 🟣 Data science | Kaggle bronze medal · [kaggle.com/mshsss](https://www.kaggle.com/mshsss) | |
 | Early 2023 | 🟢 Trading | CS skins | ★★★☆☆ |
 | 2022 | 🟢 Trading | Rust skins arbitrage | ? |
 | Late 2021 | 🟣 Gaming | Top 150 Radiant, Valorant · Episode 3, Act 3 · [tracker.gg](https://tracker.gg/valorant/profile/riot/osker%23oscar/overview?platform=pc&playlist=competitive&season=a16955a5-4ad0-f761-5e9e-389df1c892fb) | |
@@ -33,4 +33,4 @@ Now: building.
 **National University of Singapore** · Data Science  
 First Class Honours · Dean's List (1x)
 
-<sub>PnL is relative, out of 5 stars. Also at [johntanas.github.io](https://johntanas.github.io).</sub>
+<sub>PnL is relative, out of 5 stars.</sub>
