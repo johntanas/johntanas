@@ -1,13 +1,7 @@
-## Hi, I'm msh.
-
-Now: building.
-
 ### Timeline
 
 | When | | What | PnL |
 |---|---|---|---|
-| Late 2025 – early 2026 | 🟣 Gaming | Civ 5 LEKMOD playoffs | |
-| 2025 – 2026 | 🟣 Gaming | Chilling, playing Minecraft | |
 | 2025 | 🔴 Trading | Blowup | |
 | Late 2024 | 🟢 Trading | Hyperliquid airdrop | ★★★★★ |
 | Nov 2024 | 🟢 Trading | Meme coin season | ★★★★☆ |
